@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Login</title>
+</head>
+<body>
+  <h1>Login</h1>
+
+  <div id="welcome" style="margin-bottom: 10px;"></div>
+
+  <label>
+    Username:
+    <input id="username" placeholder="testuser" />
+  </label>
+  <br /><br />
+
+  <label>
+    Password:
+    <input id="password" type="password" placeholder="password123" />
+  </label>
+  <br /><br />
+
+  <button id="loginBtn">Login</button>
+  <button id="logoutBtn" style="display:none;">Logout</button>
+
+  <hr />
+
+  <button id="statusBtn">Display Status</button>
+  <div id="statusOut" style="margin-top: 10px;"></div>
+
+  <p style="margin-top: 20px;">
+    Need an account? <a href="registration.html">Register</a>
+  </p>
+
+  <script src="scripts/auth.js"></script>
+  <script src="scripts/login.js"></script>
+</body>
+</html>
